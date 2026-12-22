@@ -27,6 +27,8 @@ to Plan screen se badal lo — app default formula par chalta hai, zabardasti na
 ## Kya-kya hai
 
 - **Kharcha do tap mein** — har screen par **+**, amount likho, category dabao. Bas.
+- **Bank SMS se kharche** (Android) — bank ka SMS aaya to kharcha bhara hua milta hai, aap bas
+  category dabao. Settings se chalu hota hai, aur phone par hi rehta hai.
 - **Ghar** — kharch ke liye kitna bacha, aur roz kitna kar sakte ho. Aane wale bill pehle hi
   hata ke.
 - **Kharcha** — kya kahan gaya, din ke hisaab se.
@@ -72,6 +74,10 @@ khud delete kar do.
 3. Android "unknown apps" ki permission maangega — jis app se download kiya (Chrome, Files),
    usko allow kar do.
 4. Install.
+
+**Play Protect ne rok diya?** App SMS padh sakta hai (sirf tab jab aap Settings se chalu karo),
+isliye Google kabhi kabhi install rok deta hai. Agar purana version phone par hai to use
+**uninstall mat karna**, hisaab chala jayega. Wo waise hi chalta rahega.
 
 **Android 7.0 (API 24) ya uske baad chahiye.**
 
