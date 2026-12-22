@@ -22,18 +22,18 @@ Har mahine ki salary char hisson mein jaati hai:
 | **Mauj-Masti** | 10% | Bina guilt ke kharch karne wala hissa |
 
 ₹70,000 ki salary par ye 35,000 / 17,500 / 10,500 / 7,000 banta hai. Apna plan badalna ho
-to Salary screen se badal lo — app default formula par chalta hai, zabardasti nahi karta.
+to Plan screen se badal lo — app default formula par chalta hai, zabardasti nahi karta.
 
 ## Kya-kya hai
 
-- **Ghar** — mahine ka poora hisaab ek nazar mein, split bar ke saath.
-- **Kharcha** — kya kahan gaya, category ke hisaab se.
-- **Salary** — aayi kitni, baant kaise.
-- **Emergency** — chhe mahine ka backup kitna ban chuka hai.
-- **Invest** — paisa kaam pe laga ya nahi.
-- **Insights** — paanch aam galtiyan, jab hone lagein tab batata hai.
-- **Seekho** — poora tareeka, shuru se.
-- **Settings** — currency, theme, aur backup.
+- **Kharcha do tap mein** — har screen par **+**, amount likho, category dabao. Bas.
+- **Ghar** — kharch ke liye kitna bacha, aur roz kitna kar sakte ho. Aane wale bill pehle hi
+  hata ke.
+- **Kharcha** — kya kahan gaya, din ke hisaab se.
+- **Insights** — paisa kahan gaya, kis din gaya, aur kya theek karna hai.
+- **Plan** — mahina plan ke hisaab se chal raha hai ya nahi, aur ant tak kitna ho sakta hai.
+  Aamdani, khaate, emergency fund aur invest bhi yahin se.
+- **Settings** — categories, buckets, har baar wale bill, 19 theme, aur backup.
 
 ---
 
