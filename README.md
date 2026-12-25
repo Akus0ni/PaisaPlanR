@@ -26,14 +26,15 @@ to Plan screen se badal lo — app default formula par chalta hai, zabardasti na
 
 ## Kya-kya hai
 
-- **Kharcha do tap mein** — har screen par **+**, amount likho, category dabao. Bas.
+- **Kharcha do tap mein** — har screen par **+**, amount likho, category dabao. Bas. Aamdani bhi
+  wahin se, upar **Aamdani** chun ke.
 - **Ghar** — kharch ke liye kitna bacha, aur roz kitna kar sakte ho. Aane wale bill pehle hi
   hata ke.
 - **Kharcha** — kya kahan gaya, din ke hisaab se.
 - **Insights** — paisa kahan gaya, kis din gaya, aur kya theek karna hai.
 - **Plan** — mahina plan ke hisaab se chal raha hai ya nahi, aur ant tak kitna ho sakta hai.
   Aamdani, khaate, emergency fund aur invest bhi yahin se.
-- **Settings** — categories, buckets, har baar wale bill, 19 theme, aur backup.
+- **Settings** — categories, buckets, har baar wale bill, 19 theme, backup, aur sab data mitane ka button.
 
 ---
 
@@ -104,16 +105,20 @@ Na hamara koi account, na login, na server. Sab kuch device ke andar hi likha ja
 app bina internet ke chalti hai.
 
 Internet sirf ek cheez ke liye lagta hai, aur wo bhi tabhi jab tum khud chalu karo: Google
-Drive backup.
+Drive sync.
 
-### Google Drive backup (Android, 3.2.0 se)
+### Google Drive sync (Android, 3.3.0 se)
 
-**Settings → Google Drive backup → Google Drive jodo.** Uske baad kuch naya likhne par har
-ghante apne aap backup hota hai, app band ho tab bhi. File tumhare apne Google Drive mein
-jaati hai, PaisaPlan folder mein. App ko sirf apni banayi files dikhti hain, baaki Drive nahi.
+**Settings → Google Drive sync → Google Drive jodo.** Har phone par wahi account jodo, aur sab
+par ek hi hisaab rahega. Ek par jo likha, badla ya hataya, wo doosre par app kholte hi dikhega.
+Phone kho jaye, tab bhi hisaab Drive mein hai.
 
-File par alag lock nahi hota: jo tumhara Google account khol sake, wo ise bhi khol sakta hai.
-Do phone apne aap ek jaise nahi rehte, doosre ka likha "Yahan laao" dabakar laana hota hai.
+File tumhare apne Google Drive mein jaati hai, PaisaPlan folder mein. App ko sirf apni banayi
+files dikhti hain, baaki Drive nahi. File par alag lock nahi hota: jo tumhara Google account
+khol sake, wo ise bhi khol sakta hai.
+
+3.2.0 mein har phone apni alag file banata tha. Isliye sab phone par 3.3.0 ya uske baad ka
+version lagao. Windows par ye abhi nahi hai.
 
 Ye nahi jodoge to **backup tumhari zimmedari hai**, neeche wale tarike se.
 
@@ -127,12 +132,22 @@ nahi.
 
 Doosre device par wahi file import kar lo. Do tarike hain:
 
-- **Merge** — jo naya hai wo add hota hai, jo pehle se hai wo chhoota nahi. Ek hi file do
-  baar import kar do to kuch double nahi hota.
-- **Sab replace karo** — file ki baat aakhri maani jaati hai. Ye eklauta destructive kaam
-  hai app mein, isliye import se pehle app dikhata hai ki file mein hai kya.
+- **Merge** — jo naya hai wo add hota hai, jo yahan likha hai wo chhoota nahi. Ek hi file do
+  baar import kar do to kuch double nahi hota. Naye phone par khaate apne naam aur balance ke
+  saath aate hain.
+- **Sab replace karo** — file ki baat aakhri maani jaati hai, aur yahan ka hisaab chala jaata
+  hai.
+
+Dono se pehle app dikhata hai ki file mein kya hai, kitne khaate, aur sab mila kar kitna. Purane
+phone ke Khaate se mila lo.
 
 Phone se laptop par, ya laptop se naye phone par — dono taraf ek jaisa chalta hai.
+
+### Sab data mitana
+
+**Settings → Sab data mitao** (3.3.0 se) is device ka poora hisaab mita kar app ko naya jaisa kar
+deta hai. Google Drive ka hisaab aur doosre phone waise hi rehte hain. Ye wapas nahi aata, isliye
+pehle poochta hai aur wahin se backup banane deta hai.
 
 ---
 
