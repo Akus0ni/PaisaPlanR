@@ -100,10 +100,24 @@ aisa hona ab nahi chahiye.
 
 ## Tumhara data tumhare paas rehta hai
 
-Na koi account, na login, na server. Sab kuch device ke andar hi likha jata hai, aur app
-ko internet ki zaroorat hi nahi padti.
+Na hamara koi account, na login, na server. Sab kuch device ke andar hi likha jata hai, aur
+app bina internet ke chalti hai.
 
-Iska matlab ye bhi hai ki **backup tumhari zimmedari hai**.
+Internet sirf ek cheez ke liye lagta hai, aur wo bhi tabhi jab tum khud chalu karo: Google
+Drive backup.
+
+### Google Drive backup (Android, 3.2.0 se)
+
+**Settings → Google Drive backup → Google Drive jodo.** Uske baad kuch naya likhne par har
+ghante apne aap backup hota hai, app band ho tab bhi. File tumhare apne Google Drive mein
+jaati hai, PaisaPlan folder mein. App ko sirf apni banayi files dikhti hain, baaki Drive nahi.
+
+File par alag lock nahi hota: jo tumhara Google account khol sake, wo ise bhi khol sakta hai.
+Do phone apne aap ek jaise nahi rehte, doosre ka likha "Yahan laao" dabakar laana hota hai.
+
+Ye nahi jodoge to **backup tumhari zimmedari hai**, neeche wale tarike se.
+
+Poori baat, angrezi mein: [Privacy policy](PRIVACY.md).
 
 ### Backup aur transfer
 
