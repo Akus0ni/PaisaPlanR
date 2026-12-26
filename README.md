@@ -26,15 +26,16 @@ to Plan screen se badal lo — app default formula par chalta hai, zabardasti na
 
 ## Kya-kya hai
 
-- **Kharcha do tap mein** — har screen par **+**, amount likho, category dabao. Bas. Aamdani bhi
-  wahin se, upar **Aamdani** chun ke.
+- **Kharcha do tap mein** — har screen par **+**, amount likho, category ka icon dabao. Bas. Aamdani
+  bhi wahin se, upar **Aamdani** chun ke.
 - **Ghar** — kharch ke liye kitna bacha, aur roz kitna kar sakte ho. Aane wale bill pehle hi
   hata ke.
 - **Kharcha** — kya kahan gaya, din ke hisaab se.
 - **Insights** — paisa kahan gaya, kis din gaya, aur kya theek karna hai.
 - **Plan** — mahina plan ke hisaab se chal raha hai ya nahi, aur ant tak kitna ho sakta hai.
   Aamdani, khaate, emergency fund aur invest bhi yahin se.
-- **Settings** — categories, buckets, har baar wale bill, 19 theme, backup, aur sab data mitane ka button.
+- **Settings** — categories apne icon ke saath, buckets, har baar wale bill, 19 theme, backup, aur sab
+  data mitane ka button.
 
 ---
 
@@ -117,8 +118,9 @@ File tumhare apne Google Drive mein jaati hai, PaisaPlan folder mein. App ko sir
 files dikhti hain, baaki Drive nahi. File par alag lock nahi hota: jo tumhara Google account
 khol sake, wo ise bhi khol sakta hai.
 
-3.2.0 mein har phone apni alag file banata tha. Isliye sab phone par 3.3.0 ya uske baad ka
-version lagao. Windows par ye abhi nahi hai.
+**Sab phone par ek hi version rakho.** Ek par naya version aa gaya to purane wale ka sync ruk jaata
+hai, aur wo khud batata hai ki update karna hai. Hisaab dono par surakshit rehta hai. Windows par
+sync abhi nahi hai.
 
 Ye nahi jodoge to **backup tumhari zimmedari hai**, neeche wale tarike se.
 
