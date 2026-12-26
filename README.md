@@ -34,7 +34,7 @@ to Plan screen se badal lo — app default formula par chalta hai, zabardasti na
 - **Insights** — paisa kahan gaya, kis din gaya, aur kya theek karna hai.
 - **Plan** — mahina plan ke hisaab se chal raha hai ya nahi, aur ant tak kitna ho sakta hai.
   Aamdani, khaate, emergency fund aur invest bhi yahin se.
-- **Settings** — categories apne icon ke saath, buckets, har baar wale bill, 19 theme, backup, aur sab
+- **Settings** — categories apne icon ke saath, buckets, har baar wale bill, 21 theme, backup, aur sab
   data mitane ka button.
 
 ---
